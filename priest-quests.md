@@ -1,4 +1,4 @@
-### RFC - Ragefire Chasm
+### RFC - Ragefire Chasm (13-18)
  * [ ] Hidden Enemies
  * `!` Slaying the Beast
    - quest starts and ends in Orgrimmar and has objectives in Ragefire Chasm.
@@ -9,7 +9,7 @@
  * [ ] The Power to Destroy...
    - quest starts and ends in Undercity and has objectives in Ragefire Chasm.
 
-### WC - Wailing Caverns
+### WC - Wailing Caverns (15-25)
  * Leaders of the Fang
    - quest starts and ends in Thunder Bluff and has objectives in Wailing Caverns.
  * Serpentbloom
