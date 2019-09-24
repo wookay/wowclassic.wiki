@@ -6,7 +6,7 @@
    - quest starts in Thunder Bluff and ends in Ragefire Chasm.
  * `!` Testing an Enemy's Strength
    - quest starts and ends in Thunder Bluff and has objectives in Ragefire Chasm.
- * [ ] The Power to Destroy...
+ * `!` The Power to Destroy...
    - quest starts and ends in Undercity and has objectives in Ragefire Chasm.
 
 ### WC - Wailing Caverns (15-25)
