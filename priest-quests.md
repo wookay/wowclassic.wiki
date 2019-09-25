@@ -1,6 +1,6 @@
 ### RFC - Ragefire Chasm (13-18)
- * `!` Hidden Enemies
-   - Lieutenant's Insignia: 0/1
+ * [ ] Hidden Enemies
+   - [x] Lieutenant's Insignia: 0/1
  * [ ] Slaying the Beast
    - quest starts and ends in Orgrimmar and has objectives in Ragefire Chasm.
  * [ ] Searching for the Lost Satchel
