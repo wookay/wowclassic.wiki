@@ -1,11 +1,11 @@
 ### RFC - Ragefire Chasm (13-18)
- * [ ] Hidden Enemies
+ * [x] Hidden Enemies
    - [x] Lieutenant's Insignia: 0/1
- * [ ] Slaying the Beast
+ * [x] Slaying the Beast
    - quest starts and ends in Orgrimmar and has objectives in Ragefire Chasm.
- * [ ] Searching for the Lost Satchel
+ * [x] Searching for the Lost Satchel
    - quest starts in Thunder Bluff and ends in Ragefire Chasm.
- * [ ] Testing an Enemy's Strength
+ * [x] Testing an Enemy's Strength
    - quest starts and ends in Thunder Bluff and has objectives in Ragefire Chasm.
  * [ ] The Power to Destroy...
    - quest starts and ends in Undercity and has objectives in Ragefire Chasm.
