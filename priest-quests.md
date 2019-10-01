@@ -7,13 +7,13 @@
    - quest starts in Thunder Bluff and ends in Ragefire Chasm.
  * [x] Testing an Enemy's Strength
    - quest starts and ends in Thunder Bluff and has objectives in Ragefire Chasm.
- * [ ] The Power to Destroy...
+ * [x] The Power to Destroy...
    - quest starts and ends in Undercity and has objectives in Ragefire Chasm.
 
 ### WC - Wailing Caverns (15-25)
  * Leaders of the Fang
    - quest starts and ends in Thunder Bluff and has objectives in Wailing Caverns.
- * Serpentbloom
+ [ ] Serpentbloom
    - Requires level 14
    - quest starts and ends in Thunder Bluff and has objectives in Wailing Caverns.
 Thunder BluffThunder BluffThunder BluffThunder BluffThunder BluffThunder BluffThunder BluffThunder BluffThunder Bluff
