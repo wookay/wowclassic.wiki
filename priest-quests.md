@@ -13,7 +13,7 @@
 ### WC - Wailing Caverns (15-25)
  * Leaders of the Fang
    - quest starts and ends in Thunder Bluff and has objectives in Wailing Caverns.
- [ ] Serpentbloom
+ * [ ] Serpentbloom
    - Requires level 14
    - quest starts and ends in Thunder Bluff and has objectives in Wailing Caverns.
 Thunder BluffThunder BluffThunder BluffThunder BluffThunder BluffThunder BluffThunder BluffThunder BluffThunder Bluff
