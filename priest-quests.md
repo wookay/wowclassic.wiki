@@ -24,8 +24,9 @@ Description
  * Deviate Hides
    - Nalpak in the Wailing Caverns wants 20 Deviate Hides.
  * Smart Drinks
+   - Raptor Horns ->
    - quest starts and ends in The Barrens and has objectives in The Barrens and Wailing Caverns. https://classic.wowhead.com/quest=1491/smart-drinks
- * Trouble at the Docks
+ * [ ] Trouble at the Docks
     - Ratchet
     - Crane Operator Bigglefuzz in Ratchet wants you to retrieve the bottle of 99-Year-Old Port from Mad Magglish who is hiding in the Wailing Caverns.
  * The Glowing Shard
