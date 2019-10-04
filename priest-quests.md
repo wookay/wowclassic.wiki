@@ -23,7 +23,7 @@ Description
    - Ebru in the Wailing Caverns wants you to kill 7 Deviate Ravagers, 7 Deviate Vipers, 7 Deviate Shamblers and 7 Deviate Dreadfangs.
  * Deviate Hides
    - Nalpak in the Wailing Caverns wants 20 Deviate Hides.
- * Smart Drinks
+ * [ ] Smart Drinks
    - Raptor Horns ->
    - quest starts and ends in The Barrens and has objectives in The Barrens and Wailing Caverns. https://classic.wowhead.com/quest=1491/smart-drinks
  * [ ] Trouble at the Docks
