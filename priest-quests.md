@@ -11,7 +11,7 @@
    - quest starts and ends in Undercity and has objectives in Ragefire Chasm.
 
 ### WC - Wailing Caverns (15-25)
- * Leaders of the Fang
+ * [ ] Leaders of the Fang
    - quest starts and ends in Thunder Bluff and has objectives in Wailing Caverns.
  * [ ] Serpentbloom
    - Requires level 14
