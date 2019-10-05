@@ -19,9 +19,9 @@
 Thunder BluffThunder BluffThunder BluffThunder BluffThunder BluffThunder BluffThunder BluffThunder BluffThunder Bluff
 Description
    - Apothecary Zamah in Thunder Bluff wants you to collect 10 Serpentbloom.
- * Deviate Eradication
+ * [ ] Deviate Eradication
    - Ebru in the Wailing Caverns wants you to kill 7 Deviate Ravagers, 7 Deviate Vipers, 7 Deviate Shamblers and 7 Deviate Dreadfangs.
- * Deviate Hides
+ * [ ] Deviate Hides
    - Nalpak in the Wailing Caverns wants 20 Deviate Hides.
  * [ ] Smart Drinks
    - Raptor Horns ->
